@@ -153,7 +153,7 @@
     });
   }
   function mark() { $$('li', kul).forEach(function (li, i) { li.setAttribute('aria-selected', String(i === sel)); if (i === sel) li.scrollIntoView({ block: 'nearest' }); }); }
-  function open() { lastFocus = document.activeElement; bd.classList.add('open'); kin.value = ''; sel = 0; render(); setTimeout(function () { kin.focus(); }, 10); }
+  function open() { lastFocus = document.activeElement; bd.classList.add('open'); kin.value = ''; sel = 0; render(); kin.focus(); }
   function close() { bd.classList.remove('open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   function run(i) { var c = list[i]; if (!c) return; close(); if (c.a) c.a(); else location.href = c.u; }
   kin.addEventListener('input', function () { sel = 0; render(); });
