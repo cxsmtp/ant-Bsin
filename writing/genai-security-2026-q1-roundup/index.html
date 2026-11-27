@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-look="calibre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GenAI Security in 2026-Q1 Roundup: Same Old Gaps, Faster Exploits, and Much Better Marketing · Bhawani Singh</title>
+<meta name="description" content="AI is compressing the time between vulnerability discovery, weaponization, and exploitation.">
+<link rel="canonical" href="https://www.linkedin.com/pulse/genai-security-2026-q1-roundup-same-old-gaps-faster-exploits-singh-rnngf/">
+<meta name="author" content="Bhawani Singh">
+<meta name="theme-color" content="#050a16">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bhawani Singh">
+<meta property="og:title" content="GenAI Security in 2026-Q1 Roundup: Same Old Gaps, Faster Exploits, and Much Better Marketing">
+<meta property="og:description" content="AI is compressing the time between vulnerability discovery, weaponization, and exploitation.">
+<meta property="og:url" content="https://bhawanisingh.com/writing/genai-security-2026-q1-roundup/">
+<meta property="og:image" content="https://bhawanisingh.com/assets/covers/genai-security-2026-q1-roundup.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/ant-Bsin/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/ant-Bsin/assets/fonts/CormorantGaramond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ant-Bsin/assets/fonts/Jost-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ant-Bsin/assets/house.css?v=32be8ffd">
+<script>try{var l=localStorage.getItem('look');if(l==='calibre'||l==='maison'||l==='orbit')document.documentElement.setAttribute('data-look',l)}catch(e){}</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail" aria-label="Site">
+    <a class="brand" href="/ant-Bsin/">Bhawani Singh<small>Solutions Engineering Leader</small></a>
+    <nav aria-label="Sections">
+      <a href="/ant-Bsin/">Home <span>01</span></a>
+      <a href="/ant-Bsin/work/">Field work <span>02</span></a>
+      <a href="/ant-Bsin/leadership/">Leadership <span>03</span></a>
+      <a href="/ant-Bsin/writing/" aria-current="page">Writing <span>04</span></a>
+      <a href="/ant-Bsin/speaking/">Speaking <span>05</span></a>
+      <a href="/ant-Bsin/about/">About <span>06</span></a>
+    </nav>
+    <div class="rail-foot">
+      <div class="clock"><b data-clock>--:--</b><span>Dubai · GST</span></div>
+      <div class="looks-label">Look</div>
+      <div class="looks" role="radiogroup" aria-label="Choose a look">
+        <button type="button" role="radio" data-look-btn="calibre" aria-checked="true"><i class="sw sw-calibre"></i>Calibre</button>
+        <button type="button" role="radio" data-look-btn="maison" aria-checked="false"><i class="sw sw-maison"></i>Maison</button>
+        <button type="button" role="radio" data-look-btn="orbit" aria-checked="false"><i class="sw sw-orbit"></i>Orbit</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="top-brand" href="/ant-Bsin/">Bhawani Singh</a>
+      <div class="crumbs"><a href="/ant-Bsin/">Bhawani Singh</a><i>/</i><a href="/ant-Bsin/writing/">Writing</a><i>/</i><b>Article</b></div>
+      <div class="top-actions">
+        <button class="btn sm hide-sm" type="button" data-k-open aria-label="Search the site">Search <kbd>⌘K</kbd></button>
+        <button class="btn sm look-cycle" type="button" data-look-cycle aria-label="Change look"><i class="sw"></i></button>
+        <a class="btn sm primary" href="/ant-Bsin/about/#connect">Connect</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="essay-head"><span class="kicker">AI security</span><h1>GenAI Security in 2026-Q1 Roundup: Same Old Gaps, Faster Exploits, and Much Better Marketing</h1><p class="sub">AI is compressing the time between vulnerability discovery, weaponization, and exploitation.</p></header>
+      <div class="essay-grid">
+        <div class="essay-main"><article class="prose">
+<h2>STANDFIRST</h2>
+<p>The latest GenAI exploit roundup <strong>does not introduce fundamentally new attack classes.</strong> It confirms something more important: <strong>AI is compressing the time between vulnerability discovery, weaponization, and exploitation</strong>, while expanding the attack surface across application layers that were never designed to be adversarial.</p>
+<blockquote>
+<p>AI is compressing the time between vulnerability discovery, weaponization, and exploitation, while expanding the attack surface across application layers that were never designed to be adversarial.</p>
+</blockquote>
+<h2>WHAT HAPPENED</h2>
+<p>The <a href="https://genai.owasp.org/2026/04/14/owasp-genai-exploit-round-up-report-q1-2026/">OWASP GenAI Security Project Q1 2026 roundup</a> aggregates real-world exploit patterns observed across GenAI-enabled systems. The findings cluster around a few recurring themes:</p>
+<ul>
+<li>Prompt injection evolving into multi-step attack chains</li>
+<li>Data exfiltration through model context leakage and retrieval pipelines</li>
+<li>Abuse of tool integrations (plugins, APIs, agents) to execute unintended actions</li>
+<li>Indirect attacks via supply chain inputs such as training data, embeddings, and third-party connectors</li>
+</ul>
+<p>None of these are conceptually new in isolation. What is new is how easily they combine within AI-driven application flows, turning previously low-risk issues into exploitable paths.</p>
+<h2>WHY IT MATTERS NOW</h2>
+<p>Traditional AppSec models assume clear boundaries: input validation, business logic, and backend execution. GenAI systems blur these lines.</p>
+<p>The model becomes:</p>
+<ul>
+<li>an interpreter of untrusted input</li>
+<li>a decision-maker</li>
+<li>and in many cases, an execution orchestrator</li>
+</ul>
+<p>This creates a shift from <strong>single-point vulnerabilities</strong> to <strong>composed exploit paths</strong>, where attackers chain prompt manipulation, context poisoning, and downstream system access.</p>
+<p>The result is faster exploitation cycles with lower attacker effort.</p>
+<h2>WHAT THIS MEANS FOR APPSEC LEADERS</h2>
+<p>This is not a “new category” problem. It is an amplification problem.</p>
+<p>Existing controls—input validation, access control, dependency trust—are still relevant, but insufficient when applied in isolation.</p>
+<p>AppSec leaders need to rethink:</p>
+<ul>
+<li><strong>Control placement</strong>: security cannot sit only at API or code level</li>
+<li><strong>Ownership</strong>: AI behavior spans developers, platform teams, and data owners</li>
+<li><strong>Measurement</strong>: vulnerability counts do not reflect exploitability in agentic systems</li>
+</ul>
+<p>The priority shifts from detecting issues to <strong>containing behavior</strong>.</p>
+<h2>KEY TECHNICAL AND OPERATIONAL IMPLICATIONS</h2>
+<ul>
+<li><strong>Prompt injection is now a control bypass vector</strong> It can override application logic, not just manipulate output.</li>
+<li><strong>Context is a new attack surface</strong> Memory, embeddings, and retrieval pipelines can leak or be poisoned.</li>
+<li><strong>Tooling expands blast radius</strong> When models can call APIs or execute actions, impact moves from data exposure to system compromise.</li>
+<li><strong>Deterministic security models struggle</strong> AI responses are probabilistic, making traditional allow/deny logic harder to enforce.</li>
+<li><strong>Logging and observability are lagging</strong> Many teams cannot reconstruct how a model reached a decision or triggered an action.</li>
+</ul>
+<h2>RECOMMENDED ACTIONS</h2>
+<ul>
+<li><strong>Introduce isolation boundaries for AI systems</strong> Treat models, tools, and data sources as separate trust zones with explicit controls.</li>
+<li><strong>Enforce strict tool access governance</strong> Limit what models can call, with scoped permissions and verification layers.</li>
+<li><strong>Implement prompt and response guardrails</strong> Validate both inputs and outputs, especially before triggering downstream actions.</li>
+<li><strong>Secure the retrieval layer</strong> Apply integrity checks and access controls to embeddings, vector stores, and data connectors.</li>
+<li><strong>Adopt “fail-safe” execution patterns</strong> Critical actions should require deterministic validation, not model confidence.</li>
+<li><strong>Invest in observability for AI flows</strong> Capture prompts, context, decisions, and actions for audit and incident response.</li>
+</ul>
+<h2>FINAL TAKEAWAY</h2>
+<p>The GenAI exploit landscape is not defined by novel vulnerabilities, but by <strong>composability and speed</strong>.</p>
+<p>AI systems turn small weaknesses into complete attack paths. The organizations that adapt will not be those that scan more, but those that <strong>control how AI systems behave under adversarial conditions</strong>.</p>
+<p><strong>A practical limitation:</strong> current guidance remains high-level and lacks standardized testing frameworks for exploit reproducibility. Until that matures, teams must rely on layered controls and disciplined architecture rather than expecting precision from tooling alone.</p>
+<blockquote>
+<p><strong>The future will not wait for better security habits, so we need to keep building forward while keeping a very close eye on what comes next.</strong></p>
+</blockquote>
+        </article></div>
+        <aside class="essay-aside"><dl class="facts"><div><dt>Published</dt><dd>20 April 2026</dd></div><div><dt>Reading</dt><dd>3 min</dd></div><div><dt>Topic</dt><dd>AI security</dd></div><div><dt>First on</dt><dd><a href="https://www.linkedin.com/pulse/genai-security-2026-q1-roundup-same-old-gaps-faster-exploits-singh-rnngf/" target="_blank" rel="noopener">LinkedIn ↗</a></dd></div></dl><div class="share"><button class="btn sm" type="button" data-copy="https://bhawanisingh.com/writing/genai-security-2026-q1-roundup/" data-copy-msg="Link copied">Copy link</button><a class="btn sm" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbhawanisingh.com%2Fwriting%2Fgenai-security-2026-q1-roundup%2F" target="_blank" rel="noopener">Share on LinkedIn</a></div><a class="aside-next" href="/ant-Bsin/writing/speed-is-the-new-severity/"><span class="label">Read next</span><span>Attackers Don’t Wait for Your Triage: Speed Is the New Severity.</span></a></aside>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <span>© <span data-year>2026</span> Bhawani Singh · Dubai · Views are my own</span>
+      <span><a href="https://www.linkedin.com/in/bhawanisinghk/" target="_blank" rel="noopener me">LinkedIn</a> · <a href="mailto:contact@bhawanisingh.com">contact@bhawanisingh.com</a></span>
+    </footer>
+  </div>
+</div>
+
+<nav class="tabbar" aria-label="Sections">
+  <a href="/ant-Bsin/"><b>I</b>Home</a>
+  <a href="/ant-Bsin/work/"><b>II</b>Work</a>
+  <a href="/ant-Bsin/leadership/"><b>III</b>Lead</a>
+  <a href="/ant-Bsin/writing/" aria-current="page"><b>IV</b>Writing</a>
+  <a href="/ant-Bsin/about/"><b>V</b>About</a>
+</nav>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>window.SITE_INDEX=[{"l": "Home", "h": "Page", "u": "/ant-Bsin/"}, {"l": "Field work", "h": "Page", "u": "/ant-Bsin/work/"}, {"l": "How I lead", "h": "Page", "u": "/ant-Bsin/leadership/"}, {"l": "Articles and posts", "h": "Page", "u": "/ant-Bsin/writing/"}, {"l": "Speaking", "h": "Page", "u": "/ant-Bsin/speaking/"}, {"l": "About and contact", "h": "Page", "u": "/ant-Bsin/about/"}, {"l": "Building the region from the ground up", "h": "Field work", "u": "/ant-Bsin/work/building-the-region/"}, {"l": "Mission Zero", "h": "Field work", "u": "/ant-Bsin/work/mission-zero/"}, {"l": "Command Center", "h": "Field work", "u": "/ant-Bsin/work/command-center/"}, {"l": "AI adoption, by the numbers", "h": "Field work", "u": "/ant-Bsin/work/ai-adoption/"}, {"l": "Checkmate", "h": "Field work", "u": "/ant-Bsin/work/checkmate/"}, {"l": "Chain Potential Score", "h": "Field work", "u": "/ant-Bsin/work/chain-potential-score/"}, {"l": "GenAI Security in 2026-Q1 Roundup: Same Old Gaps, Faster Exploits, and Much Better Marketing", "h": "Article", "u": "/ant-Bsin/writing/genai-security-2026-q1-roundup/"}, {"l": "Attackers Don’t Wait for Your Triage: Speed Is the New Severity.", "h": "Article", "u": "/ant-Bsin/writing/speed-is-the-new-severity/"}, {"l": "AI code reviewers are impressive — until they’re not.", "h": "Article", "u": "/ant-Bsin/writing/ai-code-reviewers-impressive-until-theyre-not/"}, {"l": "Solution Engineering : Collaborate, Solve, Win!", "h": "Article", "u": "/ant-Bsin/writing/solution-engineering-collaborate-solve-win/"}, {"l": "From Compliance to Confidence — Build a Full-Spectrum AppSec Program", "h": "Article", "u": "/ant-Bsin/writing/from-compliance-to-confidence/"}, {"l": "Bridging the Gap: Why a Unified, Code-Centric Approach Outperforms Network-Centric Security", "h": "Article", "u": "/ant-Bsin/writing/bridging-the-gap/"}, {"l": "SBOM-Driven Security: Why It Matters and How to Secure?", "h": "Article", "u": "/ant-Bsin/writing/sbom-driven-security/"}, {"l": "Be Smart, Choose Wisely - SAST", "h": "Article", "u": "/ant-Bsin/writing/be-smart-choose-wisely-sast/"}, {"l": "Book a call", "h": "Cal.com", "u": "https://cal.com/b-singh-q2fhzw/30min"}, {"l": "LinkedIn", "h": "Profile", "u": "https://www.linkedin.com/in/bhawanisinghk/"}];</script>
+<script src="/ant-Bsin/assets/house.js?v=32be8ffd" defer></script>
+</body>
+</html>

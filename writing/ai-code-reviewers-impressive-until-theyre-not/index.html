@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" data-look="calibre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI code reviewers are impressive — until they’re not. · Bhawani Singh</title>
+<meta name="description" content="Can the maker really be the checker if we don&#x27;t add a layer that actually thinks security-first?">
+<link rel="canonical" href="https://www.linkedin.com/pulse/ai-code-reviewers-impressive-until-theyre-bhawani-singh-5w29f/">
+<meta name="author" content="Bhawani Singh">
+<meta name="theme-color" content="#050a16">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bhawani Singh">
+<meta property="og:title" content="AI code reviewers are impressive — until they’re not.">
+<meta property="og:description" content="Can the maker really be the checker if we don&#x27;t add a layer that actually thinks security-first?">
+<meta property="og:url" content="https://bhawanisingh.com/writing/ai-code-reviewers-impressive-until-theyre-not/">
+<meta property="og:image" content="https://bhawanisingh.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/ant-Bsin/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/ant-Bsin/assets/fonts/CormorantGaramond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ant-Bsin/assets/fonts/Jost-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ant-Bsin/assets/house.css?v=32be8ffd">
+<script>try{var l=localStorage.getItem('look');if(l==='calibre'||l==='maison'||l==='orbit')document.documentElement.setAttribute('data-look',l)}catch(e){}</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail" aria-label="Site">
+    <a class="brand" href="/ant-Bsin/">Bhawani Singh<small>Solutions Engineering Leader</small></a>
+    <nav aria-label="Sections">
+      <a href="/ant-Bsin/">Home <span>01</span></a>
+      <a href="/ant-Bsin/work/">Field work <span>02</span></a>
+      <a href="/ant-Bsin/leadership/">Leadership <span>03</span></a>
+      <a href="/ant-Bsin/writing/" aria-current="page">Writing <span>04</span></a>
+      <a href="/ant-Bsin/speaking/">Speaking <span>05</span></a>
+      <a href="/ant-Bsin/about/">About <span>06</span></a>
+    </nav>
+    <div class="rail-foot">
+      <div class="clock"><b data-clock>--:--</b><span>Dubai · GST</span></div>
+      <div class="looks-label">Look</div>
+      <div class="looks" role="radiogroup" aria-label="Choose a look">
+        <button type="button" role="radio" data-look-btn="calibre" aria-checked="true"><i class="sw sw-calibre"></i>Calibre</button>
+        <button type="button" role="radio" data-look-btn="maison" aria-checked="false"><i class="sw sw-maison"></i>Maison</button>
+        <button type="button" role="radio" data-look-btn="orbit" aria-checked="false"><i class="sw sw-orbit"></i>Orbit</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="top-brand" href="/ant-Bsin/">Bhawani Singh</a>
+      <div class="crumbs"><a href="/ant-Bsin/">Bhawani Singh</a><i>/</i><a href="/ant-Bsin/writing/">Writing</a><i>/</i><b>Article</b></div>
+      <div class="top-actions">
+        <button class="btn sm hide-sm" type="button" data-k-open aria-label="Search the site">Search <kbd>⌘K</kbd></button>
+        <button class="btn sm look-cycle" type="button" data-look-cycle aria-label="Change look"><i class="sw"></i></button>
+        <a class="btn sm primary" href="/ant-Bsin/about/#connect">Connect</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="essay-head"><span class="kicker">AI security</span><h1>AI code reviewers are impressive — until they’re not.</h1><p class="sub">Can the maker really be the checker if we don&#x27;t add a layer that actually thinks security-first?</p></header>
+      <div class="essay-grid">
+        <div class="essay-main"><article class="prose">
+<p>I often hear —</p>
+<blockquote>
+<p>“If AI is generating the code, and I ask it to review the same, it should make it secure too.”</p>
+</blockquote>
+<p>But let’s be honest — <strong>can the maker really be the checker</strong> if we don’t add a layer that actually <em>thinks security-first</em>?</p>
+<h2>A quick reflection</h2>
+<p>I came across an analysis on <strong>Anthropic’s Claude Code</strong>, and it really hit home. It’s fast at catching obvious issues — but still gets tricked by the subtle ones.</p>
+<ul>
+<li>Missed RCEs like Pandas DataFrame.query</li>
+<li>Approved prompt-injected backdoors</li>
+<li>Gave false confidence on unsafe logic</li>
+</ul>
+<p>Even with tools like <strong>Cursor</strong>, whenever I asked it to generate “<strong>SECURE</strong>” application code, it <strong>quietly added insecure</strong> dependencies, outdated Docker images, or vulnerable packages.</p>
+<h2>The bigger picture</h2>
+<p>As we dive deeper into <strong>AI-assisted code generation</strong>, the takeaway is simple:</p>
+<blockquote>
+<p>AI accelerates review and remediation — but we need to embed a security-thinking layer directly into the developer workflow</p>
+</blockquote>
+<p>So are we doing that while using the copilots of the world?</p>
+<h2>Enter Checkmarx Dev Assist</h2>
+<p>That’s where <strong>Checkmarx Dev Assist</strong> truly changes the game. It acts like a <strong>security-aware co-pilot</strong> inside your IDE — not just pointing out issues, but helping fix them the right way.</p>
+<ul>
+<li>Refactors code safely</li>
+<li>Identifies the blast radius of a change</li>
+<li>Keeps functionality intact while closing the gaps</li>
+<li>Brings AppSec intelligence straight into the developer’s flow</li>
+</ul>
+<p>It’s not about slowing developers down — it’s about helping them <strong>move fast</strong> <strong><em>and stay secure in the process</em></strong>.</p>
+<p>As we chase speed, we need to make sure our AI copilots come with a <strong>security conscience built-in — not bolted on later.</strong></p>
+<blockquote>
+<p>If you’re enabling AI in your SDLC, how are you ensuring your copilots code with security in mind?</p>
+</blockquote>
+<p>Please reach out if you’d like to explore how we can help <strong>pave the way for your AI-driven development strategy</strong> — and make sure innovation moves securely.</p>
+        </article><div class="essay-tags"><span>#AppSec</span><span>#AIsecurity</span><span>#DevSecOps</span><span>#Checkmarx</span><span>#CxOne</span><span>#DevAssist</span><span>#SecureCoding</span><span>#AIGovernance</span></div></div>
+        <aside class="essay-aside"><dl class="facts"><div><dt>Published</dt><dd>6 November 2025</dd></div><div><dt>Reading</dt><dd>1 min</dd></div><div><dt>Topic</dt><dd>AI security</dd></div><div><dt>First on</dt><dd><a href="https://www.linkedin.com/pulse/ai-code-reviewers-impressive-until-theyre-bhawani-singh-5w29f/" target="_blank" rel="noopener">LinkedIn ↗</a></dd></div></dl><div class="share"><button class="btn sm" type="button" data-copy="https://bhawanisingh.com/writing/ai-code-reviewers-impressive-until-theyre-not/" data-copy-msg="Link copied">Copy link</button><a class="btn sm" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbhawanisingh.com%2Fwriting%2Fai-code-reviewers-impressive-until-theyre-not%2F" target="_blank" rel="noopener">Share on LinkedIn</a></div><a class="aside-next" href="/ant-Bsin/writing/solution-engineering-collaborate-solve-win/"><span class="label">Read next</span><span>Solution Engineering : Collaborate, Solve, Win!</span></a></aside>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <span>© <span data-year>2026</span> Bhawani Singh · Dubai · Views are my own</span>
+      <span><a href="https://www.linkedin.com/in/bhawanisinghk/" target="_blank" rel="noopener me">LinkedIn</a> · <a href="mailto:contact@bhawanisingh.com">contact@bhawanisingh.com</a></span>
+    </footer>
+  </div>
+</div>
+
+<nav class="tabbar" aria-label="Sections">
+  <a href="/ant-Bsin/"><b>I</b>Home</a>
+  <a href="/ant-Bsin/work/"><b>II</b>Work</a>
+  <a href="/ant-Bsin/leadership/"><b>III</b>Lead</a>
+  <a href="/ant-Bsin/writing/" aria-current="page"><b>IV</b>Writing</a>
+  <a href="/ant-Bsin/about/"><b>V</b>About</a>
+</nav>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>window.SITE_INDEX=[{"l": "Home", "h": "Page", "u": "/ant-Bsin/"}, {"l": "Field work", "h": "Page", "u": "/ant-Bsin/work/"}, {"l": "How I lead", "h": "Page", "u": "/ant-Bsin/leadership/"}, {"l": "Articles and posts", "h": "Page", "u": "/ant-Bsin/writing/"}, {"l": "Speaking", "h": "Page", "u": "/ant-Bsin/speaking/"}, {"l": "About and contact", "h": "Page", "u": "/ant-Bsin/about/"}, {"l": "Building the region from the ground up", "h": "Field work", "u": "/ant-Bsin/work/building-the-region/"}, {"l": "Mission Zero", "h": "Field work", "u": "/ant-Bsin/work/mission-zero/"}, {"l": "Command Center", "h": "Field work", "u": "/ant-Bsin/work/command-center/"}, {"l": "AI adoption, by the numbers", "h": "Field work", "u": "/ant-Bsin/work/ai-adoption/"}, {"l": "Checkmate", "h": "Field work", "u": "/ant-Bsin/work/checkmate/"}, {"l": "Chain Potential Score", "h": "Field work", "u": "/ant-Bsin/work/chain-potential-score/"}, {"l": "GenAI Security in 2026-Q1 Roundup: Same Old Gaps, Faster Exploits, and Much Better Marketing", "h": "Article", "u": "/ant-Bsin/writing/genai-security-2026-q1-roundup/"}, {"l": "Attackers Don’t Wait for Your Triage: Speed Is the New Severity.", "h": "Article", "u": "/ant-Bsin/writing/speed-is-the-new-severity/"}, {"l": "AI code reviewers are impressive — until they’re not.", "h": "Article", "u": "/ant-Bsin/writing/ai-code-reviewers-impressive-until-theyre-not/"}, {"l": "Solution Engineering : Collaborate, Solve, Win!", "h": "Article", "u": "/ant-Bsin/writing/solution-engineering-collaborate-solve-win/"}, {"l": "From Compliance to Confidence — Build a Full-Spectrum AppSec Program", "h": "Article", "u": "/ant-Bsin/writing/from-compliance-to-confidence/"}, {"l": "Bridging the Gap: Why a Unified, Code-Centric Approach Outperforms Network-Centric Security", "h": "Article", "u": "/ant-Bsin/writing/bridging-the-gap/"}, {"l": "SBOM-Driven Security: Why It Matters and How to Secure?", "h": "Article", "u": "/ant-Bsin/writing/sbom-driven-security/"}, {"l": "Be Smart, Choose Wisely - SAST", "h": "Article", "u": "/ant-Bsin/writing/be-smart-choose-wisely-sast/"}, {"l": "Book a call", "h": "Cal.com", "u": "https://cal.com/b-singh-q2fhzw/30min"}, {"l": "LinkedIn", "h": "Profile", "u": "https://www.linkedin.com/in/bhawanisinghk/"}];</script>
+<script src="/ant-Bsin/assets/house.js?v=32be8ffd" defer></script>
+</body>
+</html>

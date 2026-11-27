@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-look="calibre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Attackers Don’t Wait for Your Triage: Speed Is the New Severity. · Bhawani Singh</title>
+<meta name="description" content="The most dangerous vulnerability today is the gap between disclosure and response.">
+<link rel="canonical" href="https://www.linkedin.com/pulse/attackers-dont-wait-your-triage-speed-new-severity-bhawani-singh-etitf/">
+<meta name="author" content="Bhawani Singh">
+<meta name="theme-color" content="#050a16">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bhawani Singh">
+<meta property="og:title" content="Attackers Don’t Wait for Your Triage: Speed Is the New Severity.">
+<meta property="og:description" content="The most dangerous vulnerability today is the gap between disclosure and response.">
+<meta property="og:url" content="https://bhawanisingh.com/writing/speed-is-the-new-severity/">
+<meta property="og:image" content="https://bhawanisingh.com/assets/covers/speed-is-the-new-severity.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/ant-Bsin/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/ant-Bsin/assets/fonts/CormorantGaramond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ant-Bsin/assets/fonts/Jost-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ant-Bsin/assets/house.css?v=32be8ffd">
+<script>try{var l=localStorage.getItem('look');if(l==='calibre'||l==='maison'||l==='orbit')document.documentElement.setAttribute('data-look',l)}catch(e){}</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail" aria-label="Site">
+    <a class="brand" href="/ant-Bsin/">Bhawani Singh<small>Solutions Engineering Leader</small></a>
+    <nav aria-label="Sections">
+      <a href="/ant-Bsin/">Home <span>01</span></a>
+      <a href="/ant-Bsin/work/">Field work <span>02</span></a>
+      <a href="/ant-Bsin/leadership/">Leadership <span>03</span></a>
+      <a href="/ant-Bsin/writing/" aria-current="page">Writing <span>04</span></a>
+      <a href="/ant-Bsin/speaking/">Speaking <span>05</span></a>
+      <a href="/ant-Bsin/about/">About <span>06</span></a>
+    </nav>
+    <div class="rail-foot">
+      <div class="clock"><b data-clock>--:--</b><span>Dubai · GST</span></div>
+      <div class="looks-label">Look</div>
+      <div class="looks" role="radiogroup" aria-label="Choose a look">
+        <button type="button" role="radio" data-look-btn="calibre" aria-checked="true"><i class="sw sw-calibre"></i>Calibre</button>
+        <button type="button" role="radio" data-look-btn="maison" aria-checked="false"><i class="sw sw-maison"></i>Maison</button>
+        <button type="button" role="radio" data-look-btn="orbit" aria-checked="false"><i class="sw sw-orbit"></i>Orbit</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="top-brand" href="/ant-Bsin/">Bhawani Singh</a>
+      <div class="crumbs"><a href="/ant-Bsin/">Bhawani Singh</a><i>/</i><a href="/ant-Bsin/writing/">Writing</a><i>/</i><b>Article</b></div>
+      <div class="top-actions">
+        <button class="btn sm hide-sm" type="button" data-k-open aria-label="Search the site">Search <kbd>⌘K</kbd></button>
+        <button class="btn sm look-cycle" type="button" data-look-cycle aria-label="Change look"><i class="sw"></i></button>
+        <a class="btn sm primary" href="/ant-Bsin/about/#connect">Connect</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="essay-head"><span class="kicker">AppSec</span><h1>Attackers Don’t Wait for Your Triage: Speed Is the New Severity.</h1><p class="sub">The most dangerous vulnerability today is the gap between disclosure and response.</p></header>
+      <div class="essay-grid">
+        <div class="essay-main"><article class="prose">
+<p>A critical Marimo flaw was exploited within <strong>9 hours and 41 minutes</strong> of disclosure. Researchers observed credential theft in <strong>under 3 minutes</strong> on vulnerable honeypot instances. The bug, tracked as <strong>CVE-2026-39987</strong>, carried a <strong>CVSS v4 score of 9.3</strong> and affected Marimo versions <strong>before 0.23.0</strong>.</p>
+<p>What makes this incident <strong>important is not just the severity.</strong> It is the timeline. A single unauthenticated WebSocket connection to the /terminal/ws endpoint was enough to obtain a full interactive shell on an exposed instance. <strong>No stolen credentials. No complicated exploit chain. Just reachability and a missing authentication check on a high-impact feature.</strong></p>
+<blockquote>
+<p>The most dangerous vulnerability today is the gap between disclosure and response.</p>
+</blockquote>
+<p>That is why this should not be viewed only as a patching event. <strong>It is an exposure event. If a developer-facing service is internet reachable, can execute commands, and has access to environment files or cloud credentials, the breach path already exists before the CVE lands in most internal workflows.</strong> In this case, the attacker reportedly moved from initial access to pulling secrets from a .env file in minutes.</p>
+<p>The broader lesson for security and engineering leaders is clear: <strong>developer tooling must be treated as privileged infrastructure. Severity scores still matter, but attacker speed now matters just as much.</strong> <strong>If your triage cycle is slower than the exploitation cycle, your real control point is not the patch. It is architecture, exposure reduction, and containment.</strong></p>
+<p>This is where the conversation needs to shift. Not toward another debate on CVSS, and not toward another reminder to patch faster. <strong>It needs to shift toward exposure, privilege, and response design.</strong> If a service is internet reachable, can execute commands, and holds credentials, then the business risk is already present before the first internal triage call begins.</p>
+<p>Security leaders should take this as a prompt for action: <strong>review exposed developer tooling, reassess where credentials live, and test whether containment can move faster than exploitation.</strong> Because if attackers are operating on a different clock, our operating model has to change with them.</p>
+<h2>If attackers now move faster than triage, then speed is no longer context. It is part of the vulnerability itself.</h2>
+        </article></div>
+        <aside class="essay-aside"><dl class="facts"><div><dt>Published</dt><dd>15 April 2026</dd></div><div><dt>Reading</dt><dd>2 min</dd></div><div><dt>Topic</dt><dd>AppSec</dd></div><div><dt>First on</dt><dd><a href="https://www.linkedin.com/pulse/attackers-dont-wait-your-triage-speed-new-severity-bhawani-singh-etitf/" target="_blank" rel="noopener">LinkedIn ↗</a></dd></div></dl><div class="share"><button class="btn sm" type="button" data-copy="https://bhawanisingh.com/writing/speed-is-the-new-severity/" data-copy-msg="Link copied">Copy link</button><a class="btn sm" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbhawanisingh.com%2Fwriting%2Fspeed-is-the-new-severity%2F" target="_blank" rel="noopener">Share on LinkedIn</a></div><a class="aside-next" href="/ant-Bsin/writing/ai-code-reviewers-impressive-until-theyre-not/"><span class="label">Read next</span><span>AI code reviewers are impressive — until they’re not.</span></a></aside>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <span>© <span data-year>2026</span> Bhawani Singh · Dubai · Views are my own</span>
+      <span><a href="https://www.linkedin.com/in/bhawanisinghk/" target="_blank" rel="noopener me">LinkedIn</a> · <a href="mailto:contact@bhawanisingh.com">contact@bhawanisingh.com</a></span>
+    </footer>
+  </div>
+</div>
+
+<nav class="tabbar" aria-label="Sections">
+  <a href="/ant-Bsin/"><b>I</b>Home</a>
+  <a href="/ant-Bsin/work/"><b>II</b>Work</a>
+  <a href="/ant-Bsin/leadership/"><b>III</b>Lead</a>
+  <a href="/ant-Bsin/writing/" aria-current="page"><b>IV</b>Writing</a>
+  <a href="/ant-Bsin/about/"><b>V</b>About</a>
+</nav>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>window.SITE_INDEX=[{"l": "Home", "h": "Page", "u": "/ant-Bsin/"}, {"l": "Field work", "h": "Page", "u": "/ant-Bsin/work/"}, {"l": "How I lead", "h": "Page", "u": "/ant-Bsin/leadership/"}, {"l": "Articles and posts", "h": "Page", "u": "/ant-Bsin/writing/"}, {"l": "Speaking", "h": "Page", "u": "/ant-Bsin/speaking/"}, {"l": "About and contact", "h": "Page", "u": "/ant-Bsin/about/"}, {"l": "Building the region from the ground up", "h": "Field work", "u": "/ant-Bsin/work/building-the-region/"}, {"l": "Mission Zero", "h": "Field work", "u": "/ant-Bsin/work/mission-zero/"}, {"l": "Command Center", "h": "Field work", "u": "/ant-Bsin/work/command-center/"}, {"l": "AI adoption, by the numbers", "h": "Field work", "u": "/ant-Bsin/work/ai-adoption/"}, {"l": "Checkmate", "h": "Field work", "u": "/ant-Bsin/work/checkmate/"}, {"l": "Chain Potential Score", "h": "Field work", "u": "/ant-Bsin/work/chain-potential-score/"}, {"l": "GenAI Security in 2026-Q1 Roundup: Same Old Gaps, Faster Exploits, and Much Better Marketing", "h": "Article", "u": "/ant-Bsin/writing/genai-security-2026-q1-roundup/"}, {"l": "Attackers Don’t Wait for Your Triage: Speed Is the New Severity.", "h": "Article", "u": "/ant-Bsin/writing/speed-is-the-new-severity/"}, {"l": "AI code reviewers are impressive — until they’re not.", "h": "Article", "u": "/ant-Bsin/writing/ai-code-reviewers-impressive-until-theyre-not/"}, {"l": "Solution Engineering : Collaborate, Solve, Win!", "h": "Article", "u": "/ant-Bsin/writing/solution-engineering-collaborate-solve-win/"}, {"l": "From Compliance to Confidence — Build a Full-Spectrum AppSec Program", "h": "Article", "u": "/ant-Bsin/writing/from-compliance-to-confidence/"}, {"l": "Bridging the Gap: Why a Unified, Code-Centric Approach Outperforms Network-Centric Security", "h": "Article", "u": "/ant-Bsin/writing/bridging-the-gap/"}, {"l": "SBOM-Driven Security: Why It Matters and How to Secure?", "h": "Article", "u": "/ant-Bsin/writing/sbom-driven-security/"}, {"l": "Be Smart, Choose Wisely - SAST", "h": "Article", "u": "/ant-Bsin/writing/be-smart-choose-wisely-sast/"}, {"l": "Book a call", "h": "Cal.com", "u": "https://cal.com/b-singh-q2fhzw/30min"}, {"l": "LinkedIn", "h": "Profile", "u": "https://www.linkedin.com/in/bhawanisinghk/"}];</script>
+<script src="/ant-Bsin/assets/house.js?v=32be8ffd" defer></script>
+</body>
+</html>
